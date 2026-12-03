@@ -1,0 +1,4047 @@
+﻿=== Log Session Started: 2026-12-02 10:41:10.380 ===
+[DEBUG_BLE_CONNECTION] Disabled - Debug logging is inactive
+Loaded colors: Color [Purple]
+Pump file name: .json
+Pump file name: 10023867351.json
+Cleared chart series.
+Cleared chart areas.
+First line: , , , , , , , , , , , 0, 0, 0, 0, 0, 0, 0, 0
+10
+Parsing current: 1,51 to 1,51
+10
+Parsing current: 1,51 to 1,51
+10
+Parsing current: 1,51 to 1,51
+10
+Parsing current: 1,51 to 1,51
+10
+Parsing current: 1,51 to 1,51
+10
+Parsing current: 1,51 to 1,51
+10
+Parsing current: 1,51 to 1,51
+First line: 00:00:22, 0, 12, 1,51, 4620000, VOLTAGE, ON, RECALCULATING, 2877, 
+10
+Parsing current: 1,51 to 1,51
+Parsed current: 1,51
+Setting up chart for 1, additional 1
+10
+Parsing current: 1,51 to 1,51
+Parsed current: 1,51
+10
+Parsing current: 1,51 to 1,51
+Parsed current: 1,51
+10
+Parsing current: 1,51 to 1,51
+Parsed current: 1,51
+10
+Parsing current: 1,51 to 1,51
+Parsed current: 1,51
+10
+Parsing current: 1,51 to 1,51
+Parsed current: 1,51
+10
+Parsing current: 1,51 to 1,51
+Parsed current: 1,51
+Cleared chart series.
+Cleared chart areas.
+Cleared chart series.
+Cleared chart areas.
+First line: , , , , , , , , , , , 0, 0, 0, 0, 0, 0, 0, 0
+10
+Parsing current: 4 to 4
+10
+Parsing current: 4 to 4
+10
+Parsing current: 1 to 1
+10
+Parsing current: 4 to 4
+10
+Parsing current: 1 to 1
+10
+Parsing current: 78 to 78
+10
+Parsing current: 4 to 4
+10
+Parsing current: 1 to 1
+10
+Parsing current: 80 to 80
+10
+Parsing current: 4 to 4
+10
+Parsing current: 1 to 1
+10
+Parsing current: 80 to 80
+10
+Parsing current: 4 to 4
+10
+Parsing current: 1 to 1
+10
+Parsing current: 80 to 80
+10
+Parsing current: 4 to 4
+10
+Parsing current: 1 to 1
+10
+Parsing current: 80 to 80
+10
+Parsing current: 4 to 4
+10
+Parsing current: 1 to 1
+10
+Parsing current: 80 to 80
+10
+Parsing current: 4 to 4
+10
+Parsing current: 1 to 1
+10
+Parsing current: 80 to 80
+10
+Parsing current: 4 to 4
+10
+Parsing current: 1 to 1
+10
+Parsing current: 80 to 80
+10
+Parsing current: 4 to 4
+10
+Parsing current: 1 to 1
+10
+Parsing current: 80 to 80
+10
+Parsing current: 4 to 4
+10
+Parsing current: 1 to 1
+10
+Parsing current: 80 to 80
+First line: 00:00:16, 0, 14, 4, 0, VOLTAGE, NOT_IMPLEMENTED, MEASURING, 3334, DualImplant#0514
+10
+Parsing current: 4 to 4
+Parsed current: 4
+10
+Parsing current: 4 to 4
+Parsed current: 4
+10
+Parsing current: 1 to 1
+Parsed current: 1
+Setting up chart for 3, additional 3
+10
+Parsing current: 4 to 4
+Parsed current: 4
+10
+Parsing current: 1 to 1
+Parsed current: 1
+10
+Parsing current: 78 to 78
+Parsed current: 78
+10
+Parsing current: 4 to 4
+Parsed current: 4
+10
+Parsing current: 1 to 1
+Parsed current: 1
+10
+Parsing current: 80 to 80
+Parsed current: 80
+10
+Parsing current: 4 to 4
+Parsed current: 4
+10
+Parsing current: 1 to 1
+Parsed current: 1
+10
+Parsing current: 80 to 80
+Parsed current: 80
+10
+Parsing current: 4 to 4
+Parsed current: 4
+10
+Parsing current: 1 to 1
+Parsed current: 1
+10
+Parsing current: 80 to 80
+Parsed current: 80
+10
+Parsing current: 4 to 4
+Parsed current: 4
+10
+Parsing current: 1 to 1
+Parsed current: 1
+10
+Parsing current: 80 to 80
+Parsed current: 80
+10
+Parsing current: 4 to 4
+Parsed current: 4
+10
+Parsing current: 1 to 1
+Parsed current: 1
+10
+Parsing current: 80 to 80
+Parsed current: 80
+10
+Parsing current: 4 to 4
+Parsed current: 4
+10
+Parsing current: 1 to 1
+Parsed current: 1
+10
+Parsing current: 80 to 80
+Parsed current: 80
+10
+Parsing current: 4 to 4
+Parsed current: 4
+10
+Parsing current: 1 to 1
+Parsed current: 1
+10
+Parsing current: 80 to 80
+Parsed current: 80
+10
+Parsing current: 4 to 4
+Parsed current: 4
+10
+Parsing current: 1 to 1
+Parsed current: 1
+10
+Parsing current: 80 to 80
+Parsed current: 80
+10
+Parsing current: 4 to 4
+Parsed current: 4
+10
+Parsing current: 1 to 1
+Parsed current: 1
+10
+Parsing current: 80 to 80
+Parsed current: 80
+Cleared chart series.
+Cleared chart areas.
+First line: , , , , , , , , , , , 0, 0, 0, 0, 0, 0, 0, 0
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 17,57 to 17,57
+10
+Parsing current: 15,45 to 15,45
+10
+Parsing current: 14,84 to 14,84
+10
+Parsing current: 14,24 to 14,24
+10
+Parsing current: 13,33 to 13,33
+10
+Parsing current: 12,72 to 12,72
+10
+Parsing current: 12,42 to 12,42
+10
+Parsing current: 11,81 to 11,81
+10
+Parsing current: 11,21 to 11,21
+10
+Parsing current: 10,6 to 10,6
+10
+Parsing current: 10,3 to 10,3
+10
+Parsing current: 10 to 10
+10
+Parsing current: 9,39 to 9,39
+10
+Parsing current: 9,09 to 9,09
+10
+Parsing current: 8,780001 to 8,780001
+10
+Parsing current: 7,87 to 7,87
+10
+Parsing current: 7,27 to 7,27
+10
+Parsing current: 6,66 to 6,66
+10
+Parsing current: 6,06 to 6,06
+10
+Parsing current: 5,45 to 5,45
+10
+Parsing current: 4,84 to 4,84
+10
+Parsing current: 4,54 to 4,54
+10
+Parsing current: 3,93 to 3,93
+10
+Parsing current: 3,63 to 3,63
+10
+Parsing current: 3,33 to 3,33
+10
+Parsing current: 3,03 to 3,03
+10
+Parsing current: 2,72 to 2,72
+10
+Parsing current: 2,42 to 2,42
+10
+Parsing current: 2,42 to 2,42
+10
+Parsing current: 2,12 to 2,12
+10
+Parsing current: 2,12 to 2,12
+10
+Parsing current: 1,81 to 1,81
+10
+Parsing current: 1,81 to 1,81
+10
+Parsing current: 1,51 to 1,51
+10
+Parsing current: 1,51 to 1,51
+10
+Parsing current: 1,51 to 1,51
+10
+Parsing current: 1,51 to 1,51
+10
+Parsing current: 1,51 to 1,51
+10
+Parsing current: 1,21 to 1,21
+10
+Parsing current: 1,21 to 1,21
+10
+Parsing current: 1,21 to 1,21
+10
+Parsing current: 1,21 to 1,21
+10
+Parsing current: 1,21 to 1,21
+10
+Parsing current: 1,21 to 1,21
+10
+Parsing current: 0,9 to 0,9
+10
+Parsing current: 0,9 to 0,9
+10
+Parsing current: 0,9 to 0,9
+10
+Parsing current: 0,9 to 0,9
+10
+Parsing current: 0,9 to 0,9
+10
+Parsing current: 0,9 to 0,9
+10
+Parsing current: 0,9 to 0,9
+10
+Parsing current: 0,9 to 0,9
+10
+Parsing current: 0,9 to 0,9
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,9 to 0,9
+10
+Parsing current: 0,9 to 0,9
+10
+Parsing current: 0,9 to 0,9
+10
+Parsing current: 0,9 to 0,9
+10
+Parsing current: 0,9 to 0,9
+10
+Parsing current: 0,9 to 0,9
+10
+Parsing current: 0,9 to 0,9
+10
+Parsing current: 0,9 to 0,9
+10
+Parsing current: 0,9 to 0,9
+10
+Parsing current: 0,9 to 0,9
+10
+Parsing current: 0,9 to 0,9
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,9 to 0,9
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,9 to 0,9
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0 to 0
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,9 to 0,9
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,9 to 0,9
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,9 to 0,9
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,9 to 0,9
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0 to 0
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0 to 0
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0 to 0
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0 to 0
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0 to 0
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0 to 0
+10
+Parsing current: 0 to 0
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0 to 0
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0 to 0
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0 to 0
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0 to 0
+10
+Parsing current: 0 to 0
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,6 to 0,6
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+10
+Parsing current: 0,3 to 0,3
+First line: 00:00:00, 0, 1496, 0,6, 0, VOLTAGE, OFF, WAITING, 2930, 
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+Setting up chart for 1, additional 1
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 17,57 to 17,57
+Parsed current: 17,57
+10
+Parsing current: 15,45 to 15,45
+Parsed current: 15,45
+10
+Parsing current: 14,84 to 14,84
+Parsed current: 14,84
+10
+Parsing current: 14,24 to 14,24
+Parsed current: 14,24
+10
+Parsing current: 13,33 to 13,33
+Parsed current: 13,33
+10
+Parsing current: 12,72 to 12,72
+Parsed current: 12,72
+10
+Parsing current: 12,42 to 12,42
+Parsed current: 12,42
+10
+Parsing current: 11,81 to 11,81
+Parsed current: 11,81
+10
+Parsing current: 11,21 to 11,21
+Parsed current: 11,21
+10
+Parsing current: 10,6 to 10,6
+Parsed current: 10,6
+10
+Parsing current: 10,3 to 10,3
+Parsed current: 10,3
+10
+Parsing current: 10 to 10
+Parsed current: 10
+10
+Parsing current: 9,39 to 9,39
+Parsed current: 9,39
+10
+Parsing current: 9,09 to 9,09
+Parsed current: 9,09
+10
+Parsing current: 8,780001 to 8,780001
+Parsed current: 8,780001
+10
+Parsing current: 7,87 to 7,87
+Parsed current: 7,87
+10
+Parsing current: 7,27 to 7,27
+Parsed current: 7,27
+10
+Parsing current: 6,66 to 6,66
+Parsed current: 6,66
+10
+Parsing current: 6,06 to 6,06
+Parsed current: 6,06
+10
+Parsing current: 5,45 to 5,45
+Parsed current: 5,45
+10
+Parsing current: 4,84 to 4,84
+Parsed current: 4,84
+10
+Parsing current: 4,54 to 4,54
+Parsed current: 4,54
+10
+Parsing current: 3,93 to 3,93
+Parsed current: 3,93
+10
+Parsing current: 3,63 to 3,63
+Parsed current: 3,63
+10
+Parsing current: 3,33 to 3,33
+Parsed current: 3,33
+10
+Parsing current: 3,03 to 3,03
+Parsed current: 3,03
+10
+Parsing current: 2,72 to 2,72
+Parsed current: 2,72
+10
+Parsing current: 2,42 to 2,42
+Parsed current: 2,42
+10
+Parsing current: 2,42 to 2,42
+Parsed current: 2,42
+10
+Parsing current: 2,12 to 2,12
+Parsed current: 2,12
+10
+Parsing current: 2,12 to 2,12
+Parsed current: 2,12
+10
+Parsing current: 1,81 to 1,81
+Parsed current: 1,81
+10
+Parsing current: 1,81 to 1,81
+Parsed current: 1,81
+10
+Parsing current: 1,51 to 1,51
+Parsed current: 1,51
+10
+Parsing current: 1,51 to 1,51
+Parsed current: 1,51
+10
+Parsing current: 1,51 to 1,51
+Parsed current: 1,51
+10
+Parsing current: 1,51 to 1,51
+Parsed current: 1,51
+10
+Parsing current: 1,51 to 1,51
+Parsed current: 1,51
+10
+Parsing current: 1,21 to 1,21
+Parsed current: 1,21
+10
+Parsing current: 1,21 to 1,21
+Parsed current: 1,21
+10
+Parsing current: 1,21 to 1,21
+Parsed current: 1,21
+10
+Parsing current: 1,21 to 1,21
+Parsed current: 1,21
+10
+Parsing current: 1,21 to 1,21
+Parsed current: 1,21
+10
+Parsing current: 1,21 to 1,21
+Parsed current: 1,21
+10
+Parsing current: 0,9 to 0,9
+Parsed current: 0,9
+10
+Parsing current: 0,9 to 0,9
+Parsed current: 0,9
+10
+Parsing current: 0,9 to 0,9
+Parsed current: 0,9
+10
+Parsing current: 0,9 to 0,9
+Parsed current: 0,9
+10
+Parsing current: 0,9 to 0,9
+Parsed current: 0,9
+10
+Parsing current: 0,9 to 0,9
+Parsed current: 0,9
+10
+Parsing current: 0,9 to 0,9
+Parsed current: 0,9
+10
+Parsing current: 0,9 to 0,9
+Parsed current: 0,9
+10
+Parsing current: 0,9 to 0,9
+Parsed current: 0,9
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,9 to 0,9
+Parsed current: 0,9
+10
+Parsing current: 0,9 to 0,9
+Parsed current: 0,9
+10
+Parsing current: 0,9 to 0,9
+Parsed current: 0,9
+10
+Parsing current: 0,9 to 0,9
+Parsed current: 0,9
+10
+Parsing current: 0,9 to 0,9
+Parsed current: 0,9
+10
+Parsing current: 0,9 to 0,9
+Parsed current: 0,9
+10
+Parsing current: 0,9 to 0,9
+Parsed current: 0,9
+10
+Parsing current: 0,9 to 0,9
+Parsed current: 0,9
+10
+Parsing current: 0,9 to 0,9
+Parsed current: 0,9
+10
+Parsing current: 0,9 to 0,9
+Parsed current: 0,9
+10
+Parsing current: 0,9 to 0,9
+Parsed current: 0,9
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,9 to 0,9
+Parsed current: 0,9
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,9 to 0,9
+Parsed current: 0,9
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0 to 0
+Parsed current: 0
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,9 to 0,9
+Parsed current: 0,9
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,9 to 0,9
+Parsed current: 0,9
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,9 to 0,9
+Parsed current: 0,9
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,9 to 0,9
+Parsed current: 0,9
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0 to 0
+Parsed current: 0
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0 to 0
+Parsed current: 0
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0 to 0
+Parsed current: 0
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0 to 0
+Parsed current: 0
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0 to 0
+Parsed current: 0
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0 to 0
+Parsed current: 0
+10
+Parsing current: 0 to 0
+Parsed current: 0
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0 to 0
+Parsed current: 0
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0 to 0
+Parsed current: 0
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0 to 0
+Parsed current: 0
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0 to 0
+Parsed current: 0
+10
+Parsing current: 0 to 0
+Parsed current: 0
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,6 to 0,6
+Parsed current: 0,6
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
+10
+Parsing current: 0,3 to 0,3
+Parsed current: 0,3
